@@ -1,4 +1,4 @@
-## Tutorial for Laseer Cut
+## Tutorial for Laser Cut
 
 How to use the laser cutters in Fabliving to built your piece. This operating mode allow you to use the software lasercut properly.
 
